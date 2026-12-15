@@ -18,13 +18,13 @@ Which continuous probability distribution best models 2-hour oral glucose tolera
 - **95% Confidence Interval for $\mu$:** `(119.52, 123.86) mg/dL` ($\text{SE} = 1.1055\text{ mg/dL}$, $\text{df} = 762$, $t_{0.025, 762} = 1.9631$, $\text{ME} = 2.1701\text{ mg/dL}$).
 
 ## Visualizations
-![Descriptive Histogram and Boxplot](figures/figure1_descriptive.png)
+![Descriptive Histogram and Boxplot](figure1_descriptive.png)
 
-![Goodness-of-Fit Comparison](figures/figure2_goodness_of_fit.png)
+![Goodness-of-Fit Comparison](figure2_goodness_of_fit.png)
 
 ## Project Files & Documentation
-- **Code & Outputs:** [Jupyter Notebook](notebook/blood_glucose_analysis.ipynb)
-- **Written Report:** [Project Report (PDF)](docs/Blood_Glucose_Project_Report.pdf)
+- **Code & Outputs:** [Jupyter Notebook](blood_glucose_analysis.ipynb)
+- **Written Report:** [Project Report (PDF)](Blood_Glucose_Project_Report.pdf)
 
 ## Tools & Acknowledgements
 - Built with Python (`pandas`, `NumPy`, `SciPy`, `Matplotlib`).
