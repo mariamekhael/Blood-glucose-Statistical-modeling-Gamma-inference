@@ -23,7 +23,7 @@ Which continuous probability distribution best models 2-hour oral glucose tolera
 ![Goodness-of-Fit Comparison](figure2_goodness_of_fit.png)
 
 ## Project Files & Documentation
-- **Code & Outputs:** [Jupyter Notebook](Probalbility II_Project.ipynb)
+- **Code & Outputs:** [Jupyter Notebook](blood_glucose_analysis.ipynb)
 - **Written Report:** [Project Report (PDF)](Blood Glucose Probability Statistics Project Report.pdf)
 
 ## Tools & Acknowledgements
